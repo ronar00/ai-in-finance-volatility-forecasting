@@ -9,7 +9,6 @@ Short answer: yes, but not by much. The LSTM is the best model, and a plain feed
 ## What is in here
 
 - `volatility_forecasting.ipynb` is the report and the code in one notebook. The outputs in it are from the run of 4 December 2026.
-- `QUESTIONS_AND_ANSWERS.md` has short answers to questions that could come up in the presentation.
 - `download_yahoo_data.py` downloads daily index prices from Yahoo Finance. It is meant for a robustness check that is not in the notebook yet.
 - `output/figures` has the figures as PNG files for the slides.
 - `output` also has the result tables as CSV files and, in `models`, the feedforward network and the LSTM of the last test block (the ones from section 7).
