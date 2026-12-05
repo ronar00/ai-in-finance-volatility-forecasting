@@ -1,6 +1,6 @@
 # Downloads daily prices (open, high, low, close) of the 25 indices from Yahoo Finance
-# and saves them in data/yahoo_daily_prices.csv. They are used for the robustness check
-# on the years after February 2020, where the Oxford-Man data stop.
+# and saves them in data/yahoo_daily_prices.csv. Prepared for a check on the years after
+# February 2020, where the Oxford-Man data stop. The notebook does not use it yet.
 #
 # Run it once in the Terminal, from the project folder, with the course environment active:
 #     python download_yahoo_data.py
